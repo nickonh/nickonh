@@ -1,9 +1,13 @@
 <h1 align="center">Hola 👋, me llamo Nicolás</h1>
-<h3 align="center">Soy un apasionado por el Desarrollo de Software de Chile</h3>
+<h3 align="center">Soy un apasionado por la Ciberseguridad y el desarrollo de software en Chile</h3>
 
-- 🌱 Actualmente estoy ampliando y especializando mis conocimientos de back-end desarrollando sistemas en **.NET CORE 7, Entity Framework, C#, Identity**
+- 🌱 Actualmente manejo técnologias como .NET Core, ASP.NET, C# y principalmente Python
 
-- 💬 Ask me about **.NET Core, ASP.NET, C#, JavaScript, CSS, HTML**
+- He generado un numeroso repertorio de Piezas de codigo con el fin abordar problematicas relacionadas a analisis agil enfocado en CiberInteligencia.
+
+- Adicionalmente me desenvuelvo como Threat Hunter lo que me hace desarrollar técnicas y software controlado para realizar pruebas en entornos coporativos y locales con el fin de detectar malas configuraciones, vulnerabilidades y vectores de ataque o explotación de sistemas.
+
+- 💬 Ask me about **Python**
 
 - 📫 Como encontrarme **n.arenasmallea@gmail.com**
 
