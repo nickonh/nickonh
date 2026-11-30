@@ -13,6 +13,7 @@
 
 - 🔎 Llevo **4 años en ciberseguridad**: empecé en Ciberdefensa en banca y hoy me dedico a **Ciberinteligencia y Threat Hunting**.
 - 🛰️ Hago hunting sobre entornos **Azure con KQL**, buscando malas configuraciones, vulnerabilidades y vectores de ataque en entornos corporativos.
+- 🛡️ He trabajado con plataformas como **Cortex XDR, CrowdStrike, Darktrace, Illumio, Panorama (Palo Alto), Wazuh y QRadar**, entre otras.
 - 🎯 Actualmente cursando un **diplomado en Red Team** (Cloud, Active Directory y Web Apps), para pensar como atacante y aterrizarlo en detecciones.
 - 🐍 Escribo herramientas propias, principalmente en **Python**, para hacer el análisis más ágil y automatizar lo repetitivo.
 - 🤖 Últimamente me interesa mucho usar **IA como orquestador** de herramientas de seguridad.
@@ -35,6 +36,18 @@
   <img src="https://img.shields.io/badge/Threat%20Hunting-1f2937?style=for-the-badge&logo=target&logoColor=white" alt="Threat Hunting"/>
   <img src="https://img.shields.io/badge/DFIR-1f2937?style=for-the-badge&logo=databricks&logoColor=white" alt="DFIR"/>
   <img src="https://img.shields.io/badge/Malware%20Analysis-1f2937?style=for-the-badge&logo=android&logoColor=white" alt="Malware Analysis"/>
+</p>
+
+**Plataformas EDR / XDR / SIEM / Red**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Cortex%20XDR-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Cortex XDR"/>
+  <img src="https://img.shields.io/badge/CrowdStrike%20Falcon-E01F3D?style=for-the-badge&logo=crowdstrike&logoColor=white" alt="CrowdStrike"/>
+  <img src="https://img.shields.io/badge/Darktrace-1C1C3C?style=for-the-badge" alt="Darktrace"/>
+  <img src="https://img.shields.io/badge/Illumio-F26722?style=for-the-badge" alt="Illumio"/>
+  <img src="https://img.shields.io/badge/Panorama%20Palo%20Alto-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Panorama Palo Alto"/>
+  <img src="https://img.shields.io/badge/Wazuh-3D7FE0?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh"/>
+  <img src="https://img.shields.io/badge/IBM%20QRadar-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM QRadar"/>
 </p>
 
 **Lenguajes y desarrollo**
